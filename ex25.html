@@ -1,7 +1,16 @@
 <head>
     <body>
         <script>
-            
+            function mostra(frase){
+        document.write(frase + "<br>");
+            }
+            var Int1 = parseInt(prompt("Digite o primeiro numero"));
+            var Int2 = parseInt(prompt("Digite o segundo numero"));
+            var quociente =(Int1 / Int2);
+            var resto = Int1 % Int2;
+
+            mostra("O quociente da divisão é;" + quociente);
+            mostra("<br> O resto da divisão é:" + resto);
         </script>
     </body>
 </head>

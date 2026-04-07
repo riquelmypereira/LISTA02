@@ -1,7 +1,12 @@
 <head>
     <body>
         <script>
-            var velocidade em km/h
+            function mostra(frase){
+        document.write(frase + "<br>");
+            }
+             var Kmh = parseFloat(prompt("Velocidade em Kmh"));
+            var ms = Kmh / 3.6;
+            mostra("Velocidade em m/s: " + ms);
         </script>
     </body>
 </head>
